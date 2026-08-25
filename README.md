@@ -2,8 +2,7 @@
 
 **Data scientist for five years, full-stack engineer since.**
 I shipped NLP at 1,000 req/s before it was fashionable. Now I build the products around the models —
-agentic pipelines, retrieval, self-hosted tools — and I measure them well enough to know which ideas
-to cut.
+agentic pipelines, retrieval, self-hosted tools on my own time.
 
 ```ts
 interface Engineer {
