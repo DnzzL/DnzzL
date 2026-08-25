@@ -1,54 +1,43 @@
+## Thomas Legrand
+
+**Data scientist for five years, full-stack engineer since.**
+I shipped NLP at 1,000 req/s before it was fashionable. Now I build the products around the models —
+agentic pipelines, retrieval, self-hosted tools — and I measure them well enough to know which ideas
+to cut.
+
 ```ts
 interface Engineer {
-  name:  "Thomas Legrand"
-  focus: "ml → product"
-  based: "Nice, France"
-  stack: [ Vue, Effect, TypeScript, AI ]
+  focus: "ml → product";
+  since: "2018, in production";
+  stack: [TypeScript, Effect, Vue, Go, Python];
+  rule: "a number beats an adjective";
 }
 ```
 
-I started in data science and moved to full-stack. These days I freelance, mostly on typed
-TypeScript products with AI somewhere in the loop.
+### What I'm building
 
-### Now
+- **[notara](https://github.com/DnzzL/notara)** — the notes app you actually own. A self-hosted Notion
+  alternative: block editor, inline databases, real-time collaboration. Entire backend in Effect, one
+  SQLite file per workspace, one container, no cloud. Architecture and licensing decisions recorded as
+  ADRs in the repo. The largest thing I have built solo.
+- **[permis-bateau-rag](https://github.com/DnzzL/permis-bateau-rag)** — a full RAG pipeline with a real
+  benchmark: 60 stratified questions, 10 out-of-domain traps. The knowledge graph I spent weeks on
+  *lost* to plain cosine similarity on ranking, so I cut it and
+  [wrote up why](https://thomas.legrand.sh/blog/260817-permis-bateau-rag/).
+- **[herdr-automations](https://github.com/DnzzL/herdr-automations)** — scheduled tasks for coding
+  agents. A prompt, a cron line, a fresh git worktree per run. Go, prebuilt binaries, no store.
+- **[cantine](https://github.com/DnzzL/cantine)** — unofficial Swile CLI. Read-only, no password, Go.
+- **[DishNow](https://thomas.legrand.sh/projects/dishnow)** — AI recipe and meal planning app. Nuxt 4,
+  PocketBase, Mistral for extraction and generation, shipped to iOS and Android via Capacitor.
 
-At FREELANCEREPUBLIK I work on Jemmo, an AI talent-matching SaaS: plan-then-execute agentic
-pipelines, a remote MCP server that exposes search to AI assistants, and ATS sync and
-reconciliation logic written in Effect.
+### At work
 
-Outside client work I'm figuring out what agentic coding actually changes day to day (parallel
-agents, git worktrees, orchestration). And I've gone fairly deep on Effect.ts, far enough that
-it now ships in client code where correctness matters, not just in side projects.
-
-[thomas.legrand.sh/now](https://thomas.legrand.sh/now)
-
-### Selected work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Notara](https://github.com/DnzzL/notara) | Self-hosted, local-first note taking | Effect, React, Electron, SQLite, Bun |
-| [RAVE Template](https://thomas.legrand.sh/projects/rave-template) | Full-stack Rust + TypeScript starter that ships as one binary | Rust, Axum, Vite, SQLite |
-| [DishNow](https://github.com/DnzzL/DishNow) | Recipe manager built around how I actually cook | Nuxt, PocketBase, Mistral |
-| [allobobo](https://thomas.legrand.sh/projects/allobobo) | AI health triage assistant | Hono, Qdrant, Vercel AI SDK |
-
-The rest: [thomas.legrand.sh/projects](https://thomas.legrand.sh/projects)
-
-### Writing
-
-Notes on whatever I'm using at the time. Effect.ts, AI-assisted coding, self-hosting, the odd
-post-mortem.
-
-- [Effect.ts: The TypeScript Standard Library That Finally Clicked](https://thomas.legrand.sh/blog/260612-effect-ts/)
-- [LLM Privacy Policies Compared: What Data Do Providers Keep?](https://thomas.legrand.sh/blog/260426-llm-privacy-policies/)
-- [Dario Was Right: The New Reality of AI Coding](https://thomas.legrand.sh/blog/20251215-dario-was-right/)
-
-[All notes](https://thomas.legrand.sh/blog) · [RSS](https://thomas.legrand.sh/rss.xml)
-
-### Tools
-
-TypeScript, Effect, Vue/Nuxt, React, Rust, Python, Bun, Hono, PostgreSQL, SQLite, Docker, Coolify.
-Reasons for each at [/uses](https://thomas.legrand.sh/uses).
+Full-stack engineer at FREELANCEREPUBLIK on **Jemmo**, an AI talent-matching SaaS: a plan-then-execute
+agentic pipeline, vector search over 22M profiles, and a remote MCP server exposing it to AI assistants
+over authenticated OAuth sessions.
 
 ### Elsewhere
 
-[Website](https://thomas.legrand.sh) · [LinkedIn](https://www.linkedin.com/in/thomas-d-legrand/)
+[thomas.legrand.sh](https://thomas.legrand.sh) · [case studies](https://thomas.legrand.sh/projects) ·
+[X](https://x.com/thomasd_legrand) · [LinkedIn](https://www.linkedin.com/in/thomas-d-legrand/) ·
+[Data for Good](https://www.dataforgood.fr/) contributor
